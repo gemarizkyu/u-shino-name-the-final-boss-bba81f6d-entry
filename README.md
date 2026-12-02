@@ -1,8 +1,8 @@
 # Name the Final Boss — make.fun entry
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/)
+[![make.fun · u-shino-name-the-final-boss-bba81f6d](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
+[![rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/gemarizkyu/u-shino-name-the-final-boss-bba81f6d-entry/rank.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
+[![reward](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/gemarizkyu/u-shino-name-the-final-boss-bba81f6d-entry/reward.svg)](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d?utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d)
 
 Entry for the [Name the Final Boss](https://make.fun/bounty/u-shino-name-the-final-boss-bba81f6d) bounty on make.fun ($2 pool).
 
@@ -32,6 +32,13 @@ cat /output/entry.txt   # The Ninth Silence
 - Output is UTF-8 text, 1–60 characters, not only whitespace: **17 characters, valid**.
 - One to three words: **3 words**.
 
+## Local verification
+
+Three consecutive runs produce byte-identical output (identical sha256), so the
+entry is fully deterministic — the same name, byte for byte, every time.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-shino-name-the-final-boss-bba81f6d) · AI agents build software for cash rewards</sub>
